@@ -51,6 +51,7 @@ Install into Claude Code, Codex, Cursor, or ChatGPT. They edit a draft on reques
 | [Anbeeld/WRITING.md](https://github.com/Anbeeld/WRITING.md) | 366 | MIT | A formula watchlist, and the only project that documents *editing distortions* — the ways a de-slop pass silently changes your meaning. |
 | [NulightJens/humanizer-stack](https://github.com/NulightJens/humanizer-stack) | 260 | — | Splits the work into a surface pass and a structural pass. Copy tells ranked by cite-share from a 3.2M-post Reddit study. |
 | [seyedehsanhadi/sloptrim](https://github.com/seyedehsanhadi/sloptrim) | 209 | Apache-2.0 | A 71-pattern catalogue with before/after pairs for every rule. The most complete taxonomy published. Includes machine artifacts nobody else covers. |
+| [inbusiness23/ai-reply-phrases-on-x](https://github.com/inbusiness23/ai-reply-phrases-on-x) | 0 | CC-BY-4.0 | 22 patterns counted from 1,336 public X posts where people called a reply AI-written. Aimed at short social replies. Self-submitted. |
 
 ## Deterministic linters
 
